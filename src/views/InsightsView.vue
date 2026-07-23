@@ -1,0 +1,1 @@
+<template><section class="panel insight"><span class="eyebrow">Why it matters</span><h2>Choose open technology with confidence</h2><p>Technology, security and procurement teams can share approved guidance, see language gaps and follow each assessment from draft to approval.</p></section></template>
